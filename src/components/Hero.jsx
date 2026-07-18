@@ -55,16 +55,7 @@ export default function Hero() {
         <div className="hero-art">
           <div className="art-ring" />
           <div className="photo-frame">
-            {/* Swap this placeholder for <img src="/your-photo.jpg" alt="Fiza Majid" /> */}
-            <div className="photo-placeholder">
-              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" strokeWidth="1.4">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <circle cx="9" cy="10.5" r="2" />
-                <path d="M3 17.5 8 13l3 2.6L16 11l5 5" />
-              </svg>
-              <span>Add your photo here</span>
-              <em>Swap this box for a real headshot — 4:5 ratio works best</em>
-            </div>
+            <img src="/pic.png" alt="Fiza Majid" className="photo-img" />
           </div>
           <div className="gauge-tick tick1" />
           <div className="gauge-tick tick2" />
