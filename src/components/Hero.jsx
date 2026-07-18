@@ -2,10 +2,6 @@ function scrollTo(id) {
   document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 }
 
-function handleResumeClick(e) {
-  e.preventDefault();
-  alert('Drop your resume PDF into /public (e.g. resume.pdf) and point this button at it: href="/resume.pdf" download.');
-}
 
 export default function Hero() {
   return (
@@ -32,7 +28,7 @@ export default function Hero() {
             <button className="btn btn-ghost" onClick={() => scrollTo("contact")}>
               Contact me
             </button>
-            <a href="#" className="btn btn-outline" onClick={handleResumeClick}>
+            <a href="/resume.pdf" className="btn btn-outline" download="Fiza_Majid_Resume.pdf">
               ↓ Resume
             </a>
           </div>

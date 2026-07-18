@@ -9,7 +9,7 @@ export default function Experience() {
       <div className="job-card">
         <div className="job-head">
           <span className="job-role">Full-Stack Developer Intern</span>
-          <span className="job-date">Jun 8 — Aug 8, 2025 · 2 months</span>
+          <span className="job-date">Jun 8 — Aug 8, 2026 · 2 months</span>
         </div>
         <div className="job-org">Lenok Solution</div>
         <ul>

@@ -14,10 +14,10 @@ export default function Contact() {
           read everything and reply quickly.
         </p>
         <div className="contact-links">
-          <a className="btn btn-primary" href="mailto:fizamajid17@gmail.com">
+          <a className="btn btn-primary" href="mailto:fizamajid@cethalassery.ac.in">
             Email me
           </a>
-          <a className="btn btn-ghost" href="https://linkedin.com/in/fizamajid/" target="_blank" rel="noopener noreferrer">
+          <a className="btn btn-ghost" href="https://www.linkedin.com/in/fiza-majid-703783293/" target="_blank" rel="noopener noreferrer">
             LinkedIn
           </a>
           <a className="btn btn-ghost" href="https://github.com/fizamajid17" target="_blank" rel="noopener noreferrer">
